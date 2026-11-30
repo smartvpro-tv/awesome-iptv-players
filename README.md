@@ -41,6 +41,7 @@ Almost every paid app has a free trial or a free tier with ads. Try before buyin
 | XCIPTV | Free | Yes | Yes | No | Lightweight, works well on older Firesticks. |
 | OTT Navigator | Free / Premium | Yes | Yes | No | Very customisable, strong EPG, catch-up support. |
 | IBO Player | Free trial / Yearly | Yes | Yes | No | Activated by MAC address through a web panel, no typing on the TV. |
+| [Playova](https://playova.com/) | 14-day free trial / Yearly | Yes | Yes | No | In the Amazon Appstore for both Fire OS and Vega OS sticks, so no sideloading. One licence also covers phone, Apple TV and computer. |
 | [VLC](https://www.videolan.org/vlc/) | Free | Yes | No | No | Plays a single M3U, no EPG. Good for testing a link. |
 
 All of these are sideloaded through the **Downloader** app when they are not in the Amazon Appstore for your region.
@@ -55,6 +56,7 @@ All of these are sideloaded through the **Downloader** app when they are not in 
 | Televizo | Free / Premium | Yes | Yes | No | Fast channel switching, small footprint. |
 | GSE Smart IPTV | Free / Pro | Yes | Yes | No | Older but still maintained; supports EPG in several formats. |
 | Perfect Player | Free / Paid | Yes | Yes | No | Classic choice, minimal UI. |
+| [Playova](https://playova.com/) | 14-day free trial / Yearly | Yes | Yes | No | TV guide, catch-up and recording; plays HEVC, AC-3/E-AC-3 and image subtitles without settings. |
 | [Kodi](https://kodi.tv/) + PVR IPTV Simple Client | Free | Yes | No | No | See the [Kodi](#kodi) section. |
 
 ## Samsung Smart TV (Tizen)
@@ -89,6 +91,7 @@ Tip: write down the MAC address shown in the app before you go to the activation
 | GSE Smart IPTV | Free / Pro | Yes | Yes | No | Supports Chromecast and AirPlay. |
 | iPlayTV | Paid | Yes | Yes | No | Apple TV focused, clean interface. |
 | Flex IPTV | Free / Pro | Yes | Yes | No | Apple TV and iOS. |
+| [Playova](https://playova.com/) | 14-day free trial / Yearly | Yes | Yes | No | On the Apple TV App Store. |
 | [VLC](https://www.videolan.org/vlc/) | Free | Yes | No | No | Testing only. |
 
 ## Windows
@@ -98,6 +101,7 @@ Tip: write down the MAC address shown in the app before you go to the activation
 | IPTV Smarters Pro (Windows) | Free | Yes | Yes | No | Same interface as the TV app. |
 | MyIPTV Player | Free | Yes | No | No | Microsoft Store app with EPG support. |
 | [IPTVnator](https://github.com/4gray/iptvnator) | Free, open source | Yes | Yes | No | Cross-platform Electron app, also on Linux and macOS. |
+| [Playova](https://playova.com/) | 14-day free trial / Yearly | Yes | Yes | No | Microsoft Store app with TV guide, catch-up and scheduled recording. |
 | [VLC](https://www.videolan.org/vlc/) | Free | Yes | No | No | Open the M3U via *Media → Open Network Stream*. |
 | [Kodi](https://kodi.tv/) | Free | Yes | No | No | With the PVR IPTV Simple Client add-on. |
 
@@ -106,6 +110,7 @@ Tip: write down the MAC address shown in the app before you go to the activation
 | App | Price | M3U | Xtream | MAG | Notes |
 |---|---|---|---|---|---|
 | IPTV Smarters Pro (macOS) | Free | Yes | Yes | No | |
+| [Playova](https://playova.com/) | 14-day free trial / Yearly | Yes | Yes | No | Mac App Store. |
 | [IPTVnator](https://github.com/4gray/iptvnator) | Free, open source | Yes | Yes | No | |
 | [VLC](https://www.videolan.org/vlc/) | Free | Yes | No | No | |
 | [Kodi](https://kodi.tv/) | Free | Yes | No | No | |
@@ -116,6 +121,7 @@ Tip: write down the MAC address shown in the app before you go to the activation
 |---|---|---|---|---|---|
 | [Hypnotix](https://github.com/linuxmint/hypnotix) | Free, open source | Yes | Yes | No | Ships with Linux Mint; supports Xtream and M3U. |
 | [IPTVnator](https://github.com/4gray/iptvnator) | Free, open source | Yes | Yes | No | AppImage, deb, rpm, Flatpak. |
+| [Playova](https://playova.com/) | 14-day free trial / Yearly | Yes | Yes | No | Download from the website. |
 | [VLC](https://www.videolan.org/vlc/) | Free | Yes | No | No | |
 | [Kodi](https://kodi.tv/) | Free | Yes | No | No | |
 
